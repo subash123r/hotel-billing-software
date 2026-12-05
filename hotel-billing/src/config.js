@@ -1,6 +1,6 @@
 // Edit these details - they appear on every printed receipt.
 export const HOTEL = {
-  name: 'Hotel Annapoorna',
+  name: ' Ambi Mess',
   tagline: 'Pure Vegetarian Restaurant',
   address: 'Main Road, Your City',
   phone: '',
