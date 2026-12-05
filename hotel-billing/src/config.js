@@ -1,8 +1,8 @@
 // Edit these details - they appear on every printed receipt.
 export const HOTEL = {
   name: ' Ambi Mess',
-  tagline: 'Pure Vegetarian Restaurant',
-  address: 'Main Road, Your City',
+  tagline: 'NON VEG Restaurant',
+  address: 'Near Petrol Bank 44MP+V8H, Kurubarpet,Gowripete,Kolar,Karanataka 563101',
   phone: '',
 };
 
